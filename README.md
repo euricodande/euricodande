@@ -8,10 +8,10 @@
   <a href="mailto:euricodande12@gmail.com"> 
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" /> 
   </a> 
-  <a href="YOUR_PORTFOLIO_LINK_HERE"> 
+  <a href="https://eurico-dande.vercel.app"> 
     <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel&logoColor=white" /> 
   </a> 
-  <a href="YOUR_LINKEDIN_LINK_HERE"> 
+  <a href="https://www.linkedin.com/in/eurico-dande-22237223b"> 
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" /> 
   </a> 
 </p>
