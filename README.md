@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm a **Final-year Software Engineering student** at **NUST (Namibia University of Science and Technology)**, passionate about building practical, real-world software.
+I'm a **Final-year Software Development student** at **NUST (Namibia University of Science and Technology)**, passionate about building practical, real-world software.
 
 I'm currently focused on becoming a **full-stack developer** by building projects that include:
 
